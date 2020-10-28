@@ -28,6 +28,9 @@ Example Playlist:
 ```
 # This is an example playlist
 # You can put this in your Playlists folder as example_playlist.txt
+
+# The following line currently makes the playlist shuffle
+# Remove this line entirely if you don't want shuffling
 # shuffle
 
 PLUib4KwT0DMJaPgg_nr1ia8FY5JcXksvb
