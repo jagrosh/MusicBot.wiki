@@ -22,7 +22,7 @@ Local playlists are .txt files found in the `Playlists` folder in the same folde
 * links to online streams or radio
 * searches, prefixed by `ytsearch:` for a youtube search and `scsearch:` for a soundcloud search
 
-Lines starting with `#` or `//` are ignored. To make a playlist automatically shuffle when loaded, add `#shuffle` or `//shuffle` on its own line somewhere in the playlist.
+Lines starting with `#` or `//` are ignored for songs. To make a playlist automatically shuffle when loaded, add `#shuffle` or `//shuffle` on its own line somewhere in the playlist.
 
 Example Playlist:
 ```
