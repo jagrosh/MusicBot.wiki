@@ -33,9 +33,14 @@ Example Playlist:
 # Remove this line entirely if you don't want shuffling
 # shuffle
 
+# youtube playlist id:
 PLUib4KwT0DMJaPgg_nr1ia8FY5JcXksvb
+
+# searches
 ytsearch:gorillaz dare audio
 scsearch:lights metrognome
+
+# direct link
 https://www.youtube.com/watch?v=x7ogV49WGco
 ```
 Example Command:
