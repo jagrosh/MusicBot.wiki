@@ -1,5 +1,5 @@
-## **[[Setup]]**
-- [[Setup]]
+## Getting Started
+- **[[Setup]]**
 - [Latest Release Download](https://github.com/jagrosh/MusicBot/releases/latest)
 - [[Installing Java]]
 - [[Finding Your User ID]]
@@ -13,6 +13,7 @@
 - [[Full Command Reference]]
 - [[Example Config]]
 - [[Troubleshooting]]
+- [[24-7 Hosting]]
 
 ***
 
@@ -21,3 +22,11 @@
 - [Development Server](https://discord.gg/0p9LSGoRLu6Pet0k)
 - [Donations](https://www.patreon.com/jagrosh)
 - [Discord Bots](https://discord.bots.gg)
+
+***
+
+### For Advanced Users
+- [[Advanced Config Options]]
+- [[Advanced Playlist Generation]]
+- [[Common Eval Scripts]]
+- [[Things That Won't Be Added]]
