@@ -1,5 +1,5 @@
 ### Non-Music Commands/Features
-JMusicBot is a music bot, so features that have no relation to music (such as moderation or image-generation features) will not be added.
+JMusicBot is a music bot, so features that have no relation to music (such as moderation or image-generation features) will not be added. If you need a bot that does things other than music, consider searching on the [Discord Bots website](https://discord.bots.gg).
 
 ### Spotify
 Playing from Spotify is not possible, for three main reasons:
