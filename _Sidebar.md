@@ -18,7 +18,7 @@
 ***
 
 ### Other Links
-- [Planned Features](https://github.com/jagrosh/MusicBot/projects/1)
+- [Discussions](https://github.com/jagrosh/MusicBot/discussions)
 - [Development Server](https://discord.gg/0p9LSGoRLu6Pet0k)
 - [Donations](https://www.patreon.com/jagrosh)
 - [Discord Bots](https://discord.bots.gg)
