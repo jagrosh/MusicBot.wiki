@@ -3,7 +3,7 @@
 
 <br>
 
-## 2️ Download JMusicBot
+## 2️⃣ Download JMusicBot
 * Download the latest **JMusicBot-X.Y.Z.jar** (and optionally, example **config.txt** file) from the [releases](https://github.com/jagrosh/MusicBot/releases/latest) page (or, get the URL from the releases page and then use wget or similar command-line tool to download).
 * Your folder should look similar to this (on desktop):  
 ![View](http://i.imgur.com/14x9uDy.png)
