@@ -1,19 +1,19 @@
 ## Getting Started
-- **[[Setup]]**
+- **[Setup](https://jmusicbot.com/setup)**
 - [Latest Release Download](https://github.com/jagrosh/MusicBot/releases/latest)
-- [[Installing Java]]
-- [[Finding Your User ID]]
-- [[Getting a Bot Token]]
-- [[Adding Your Bot To Your Server]]
+- [Installing Java](https://jmusicbot.com/installing-java)
+- [Finding Your User ID](https://jmusicbot.com/finding-your-user-id)
+- [Getting a Bot Token](https://jmusicbot.com/getting-a-bot-token)
+- [Adding Your Bot To Your Server](https://jmusicbot.com/adding-your-bot)
 
 ***
 
 ## Resources
-- [[Playlists]]
-- [[Full Command Reference]]
-- [[Example Config]]
-- [[Troubleshooting]]
-- [[24-7 Hosting]]
+- [Playlists](https://jmusicbot.com/playlists)
+- [Full Command Reference](https://jmusicbot.com/commands)
+- [Example Config](https://jmusicbot.com/config)
+- [Troubleshooting](https://jmusicbot.com/troubleshooting)
+- [24-7 Hosting](https://jmusicbot.com/hosting)
 
 ***
 
@@ -26,7 +26,7 @@
 ***
 
 ### For Advanced Users
-- [[Advanced Config Options]]
-- [[Advanced Playlist Generation]]
-- [[Common Eval Scripts]]
-- [[Things That Won't Be Added]]
+- [Advanced Config Options](https://jmusicbot.com/advanced-config)
+- [Advanced Playlist Generation](https://jmusicbot.com/advanced-playlists)
+- [Common Eval Scripts](https://jmusicbot.com/advanced-eval)
+- [Things That Won't Be Added](https://jmusicbot.com/things-that-wont-be-added)
